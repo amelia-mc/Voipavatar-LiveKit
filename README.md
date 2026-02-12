@@ -201,7 +201,3 @@ docker run --gpus all --rm \
 ### Out of memory
 - Reduce avatar video length (fewer cached frames)
 - Use smaller resolution avatar video
-
-## License
-
-This project wraps [MuseTalk](https://github.com/TMElyralab/MuseTalk) which has its own license terms. See MuseTalk repository for details.
